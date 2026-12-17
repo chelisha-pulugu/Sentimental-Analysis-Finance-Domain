@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Data
+*.csv
+*.xlsx
+*.json
+!models/traditional/traditional_models_metrics.json
+!models/bert_embeddings/model_info.json
+!models/bert_mpnet/model_info.json
+!.streamlit/config.toml
+
+# Models (large files)
+*.pt
+*.pth
+*.bin
+*.safetensors
+models/bert/
+models/finbert/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Streamlit config is included
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# System
+Thumbs.db
